@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bajaj | Kick Start Garage</title>
+    <link rel="icon" href="../images/logo 1.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="bg-white text-slate-900">
+
+    <header>
+        <div class="logo">
+            <img src="../images/LOGO.ico" alt="Kick Start Garage Logo" class="logo-img">
+            <span>Kick Start Garage</span>
+        </div>
+
+        <!-- Always visible Search Bar -->
+        <div class="search-bar">
+            <input type="text" placeholder="Search ">
+        </div>
+
+        <a href="Brands/signup-page.html" class="join-btn" id="signup-btn">Sign Up</a>
+        <a href="Brands/Login-page.html" class="join-btn" id="login-btn">Log In</a>
+        <a href="Brands/profile-page.html" class="join-btn" id="profile-link" style="display: none;">Profile</a>
+        <button class="join-btn" id="logout-btn" style="display: none;">Log Out</button>
+
+        <div class="hamburger" onclick="toggleMenu()">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+
+        <!-- Slide Menu -->
+        <nav class="menu" id="menu">
+            <span class="close-btn" onclick="toggleMenu()">✖</span>
+            <a href="#">SPECS</a>
+            <a href="#">CLASSIFIEDS</a>
+            <a href="#">BIKE REVIEWS</a>
+            <a href="#" class="toggle" onclick="toggleSubmenu(event, 'reviews')">PRODUCT REVIEWS</a>
+            <div class="submenu" id="reviews">
+                <a href="#">Helmets</a>
+                <a href="#">Gear</a>
+            </div>
+            <a href="#" class="toggle" onclick="toggleSubmenu(event, 'types')">TYPES</a>
+            <div class="submenu" id="types">
+                <a href="#">Sport</a>
+                <a href="#">Cruiser</a>
+            </div>
+            <a href="#" class="toggle" onclick="toggleSubmenu(event, 'brands')">BRANDS</a>
+            <div class="submenu" id="brands">
+                <a href="royalEnfield.html">Royal Enfield</a>
+                <a href="yamaha.html">Yamaha</a>
+                <a href="bajaj.html">Bajaj</a>
+                <a href="honda.html">Honda</a>
+                <a href="hero.html">Hero</a>
+                <a href="suzuki.html">Suzuki</a>
+                <a href="harleyDavison.html">Harley-Davinson</a>
+                <a href="bmw.html">BMW</a>
+                <a href="tvs.html">TVS</a>
+            </div>
+            <a href="#">RESOURCES</a>
+            <a href="#">INSURANCE</a>
+        </nav>
+    </header>
+
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Title -->
+        <h1 class="mt-8 text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
+            Bajaj MotorCycle
+        </h1> <br>
+
+        <!-- Updated + Share -->
+        <div class="flex items-center gap-3">
+            <div
+                class="inline-block bg-yellow-100 text-yellow-800 font-semibold px-3 py-1 rounded-md shadow-sm hover:bg-yellow-200 transition">
+                <a href="#">
+                    Updated: <span class="font-normal">December 6th, 2021</span>
+                </a>
+            </div>
+            <div
+                class="inline-block bg-darkblue-100 text-blue-800 font-semibold px-3 py-1 rounded-md shadow-sm hover:bg-darkblue-200 transition">
+                <a href="https://timesofindia.indiatimes.com/business/india-business/bajaj-auto-to-acquire-majority-stake-in-austrian-bike-maker-ktm/articleshow/121339463.cms"
+                    class="hover:underline">Articles</a> | <a href="https://www.bajajauto.com/"
+                    class="hover:underline">Website</a>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!--Image 1-->
+    <div
+        class="max-w-5xl mx-auto my-12 p-8 bg-white rounded-xl shadow-lg flex flex-col md:flex-row gap-10 items-center">
+        <img src="../images/bajaj-page1.avif" alt="Bajaj Pulsar 220F Motorcycle"
+            class="w-full md:w-2/3 rounded-lg object-cover" />
+
+        <div class="flex-1">
+            <h2 class="text-4xl font-extrabold text-slate-900">Bajaj Pulsar 220F</h2>
+            <p class="mt-5 text-lg text-slate-700 leading-relaxed">
+                The Bajaj Pulsar 220F is a semi-faired sports commuter motorcycle that has
+                been a staple in the Indian market for years. Known for its aggressive
+                styling, powerful DTS-i engine, and accessible performance, it offers a
+                thrilling yet comfortable ride. The Pulsar 220F's iconic projector headlamp
+                and sporty design have made it a favorite among young riders seeking a
+                powerful and reliable machine.
+            </p>
+        </div>
+    </div>
+
+
+    <!--Image 2-->
+    <div
+        class="max-w-5xl mx-auto my-12 p-8 bg-white rounded-xl shadow-lg flex flex-col md:flex-row gap-10 items-center">
+        <img src="../images/bajaj-page2.avif" alt="Bajaj Pulsar NS160 Motorcycle"
+            class="w-full md:w-2/3 rounded-lg object-cover" />
+
+        <div class="flex-1">
+            <h2 class="text-4xl font-extrabold text-slate-900">Bajaj Pulsar NS160</h2>
+            <p class="mt-5 text-lg text-slate-700 leading-relaxed">
+                The Bajaj Pulsar NS160 is a naked street motorcycle that delivers a thrilling
+                and agile riding experience. Inspired by its larger sibling, the NS200, it
+                features aggressive streetfighter styling, a perimeter frame, and a refined
+                160cc DTS-i engine. The NS160 offers a perfect balance of performance,
+                handling, and everyday usability, making it a popular choice for young
+                riders.
+            </p>
+        </div>
+    </div>
+
+
+    <!--Image 3-->
+    <div
+        class="max-w-5xl mx-auto my-12 p-8 bg-white rounded-xl shadow-lg flex flex-col md:flex-row gap-10 items-center">
+        <img src="../images/bajaj-page3.avif" alt="Bajaj Pulsar N250 Motorcycle"
+            class="w-full md:w-2/3 rounded-lg object-cover" />
+
+        <div class="flex-1">
+            <h2 class="text-4xl font-extrabold text-slate-900">Pulsar N250</h2>
+            <p class="mt-5 text-lg text-slate-700 leading-relaxed">
+                The Bajaj Pulsar N250 is a modern naked streetfighter that marks a new
+                generation for the Pulsar brand. It's powered by a new 249cc, oil-cooled,
+                single-cylinder engine that offers strong performance and a refined riding
+                experience. With its aggressive styling, muscular design, and features like
+                a mono-shock suspension and LED lighting, the N250 is built for riders
+                who want a powerful and technologically advanced motorcycle for both city
+                and highway rides.
+            </p>
+        </div>
+    </div>
+
+
+    <!--Image 4-->
+    <div
+        class="max-w-5xl mx-auto my-12 p-8 bg-white rounded-xl shadow-lg flex flex-col md:flex-row gap-10 items-center">
+        <img src="../images/bajaj-page4.avif" alt="Bajaj Pulsar NS125 Motorcycle"
+            class="w-full md:w-2/3 rounded-lg object-cover" />
+
+        <div class="flex-1">
+            <h2 class="text-4xl font-extrabold text-slate-900">Bajaj Pulsar NS125</h2>
+            <p class="mt-5 text-lg text-slate-700 leading-relaxed">
+                The Bajaj Pulsar NS125 is a sporty and accessible naked street motorcycle.
+                Designed for new riders and urban commuters, it features the aggressive
+                'Naked Sport' styling of its larger siblings. The 125cc engine delivers a
+                peppy and fuel-efficient performance, while the perimeter frame provides
+                agile handling. The NS125 is a stylish and practical motorcycle that offers
+                a perfect entry point into the world of performance bikes.
+            </p>
+        </div>
+    </div>
+
+    <!--Image 5-->
+    <div
+        class="max-w-5xl mx-auto my-12 p-8 bg-white rounded-xl shadow-lg flex flex-col md:flex-row gap-10 items-center">
+        <img src="../images/bajaj-page5.avif" alt="Bajaj Pulsar 150 Motorcycle"
+            class="w-full md:w-2/3 rounded-lg object-cover" />
+
+        <div class="flex-1">
+            <h2 class="text-4xl font-extrabold text-slate-900">Bajaj Pulsar 150</h2>
+            <p class="mt-5 text-lg text-slate-700 leading-relaxed">
+                The Bajaj Pulsar 150 is a legendary motorcycle that has defined the
+                sports commuter segment in India. Known for its muscular design,
+                reliable DTS-i engine, and comfortable riding ergonomics, it has
+                become a household name. The Pulsar 150 offers a perfect blend of
+                performance, mileage, and durability, making it a popular choice
+                for millions of riders seeking a dependable and sporty bike for
+                everyday use.
+            </p>
+        </div>
+    </div>
+
+
+    <!--Image 6-->
+    <div
+        class="max-w-5xl mx-auto my-12 p-8 bg-white rounded-xl shadow-lg flex flex-col md:flex-row gap-10 items-center">
+        <img src="../images/bajaj-page6.webp" alt="Bajaj Pulsar 200NS Motorcycle"
+            class="w-full md:w-2/3 rounded-lg object-cover" />
+
+        <div class="flex-1">
+            <h2 class="text-4xl font-extrabold text-slate-900">Bajaj Pulsar NS200</h2>
+            <p class="mt-5 text-lg text-slate-700 leading-relaxed">
+                The Bajaj Pulsar NS200 is a naked streetfighter that brought a new level
+                of performance to the Pulsar brand. With its aggressive design,
+                perimeter frame, and a liquid-cooled, triple-spark DTS-i engine, it
+                offers superior power and handling. The NS200 is known for its
+                sharp dynamics and thrilling acceleration, making it a popular choice
+                for enthusiasts who crave a sporty and capable motorcycle.
+            </p>
+        </div>
+    </div>
+
+
+    <!-- Pagination -->
+    <div class="pagination">
+        <a href="royalEnfield.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">1</a>
+        <a href="yamaha.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">2</a>
+        <a href="bajaj.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">3</a>
+        <a href="honda.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">4</a>
+        <a href="hero.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">5</a>
+        <a href="suzuki.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">6</a>
+        <a href="harleyDavison.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">7</a>
+        <a href="bmw.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">8</a>
+        <a href="tvs.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">9</a>
+    </div>
+
+
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Logo -->
+            <div class="flex justify-center items-center space-x-2">
+                <img src="../images/LOGO.ico" alt="Kick Start Garage Logo" class="h-10 w-auto object-contain">
+            </div>
+
+            <!-- Links -->
+            <div class="footer-links">
+                <a href="#">About</a>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Contact us</a>
+                <a href="#">Advertising</a>
+                <a href="#">Copyright</a>
+            </div>
+
+            <!-- Social Icons -->
+            <div class="footer-social">
+                <span>Follow us</span>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+
+            <!-- Copyright -->
+            <div class="footer-copy">
+                © 2025 Nuts and Bolts. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+
+</body>
+
+</html>

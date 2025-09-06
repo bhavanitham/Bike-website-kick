@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Yamaha | Kick Start Garage</title>
+    <link rel="icon" href="../images/logo 1.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="bg-white text-slate-900">
+
+    <header>
+        <div class="logo">
+            <img src="../images/LOGO.ico" alt="Kick Start Garage Logo" class="logo-img">
+            <span>Kick Start Garage</span>
+        </div>
+
+        <!-- Always visible Search Bar -->
+        <div class="search-bar">
+            <input type="text" placeholder="Search ">
+        </div>
+
+        <a href="Brands/signup-page.html" class="join-btn" id="signup-btn">Sign Up</a>
+        <a href="Brands/Login-page.html" class="join-btn" id="login-btn">Log In</a>
+        <a href="Brands/profile-page.html" class="join-btn" id="profile-link" style="display: none;">Profile</a>
+        <button class="join-btn" id="logout-btn" style="display: none;">Log Out</button>
+
+        <div class="hamburger" onclick="toggleMenu()">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+
+        <!-- Slide Menu -->
+        <nav class="menu" id="menu">
+            <span class="close-btn" onclick="toggleMenu()">✖</span>
+            <a href="#">SPECS</a>
+            <a href="#">CLASSIFIEDS</a>
+            <a href="#">BIKE REVIEWS</a>
+            <a href="#" class="toggle" onclick="toggleSubmenu(event, 'reviews')">PRODUCT REVIEWS</a>
+            <div class="submenu" id="reviews">
+                <a href="#">Helmets</a>
+                <a href="#">Gear</a>
+            </div>
+            <a href="#" class="toggle" onclick="toggleSubmenu(event, 'types')">TYPES</a>
+            <div class="submenu" id="types">
+                <a href="#">Sport</a>
+                <a href="#">Cruiser</a>
+            </div>
+            <a href="#" class="toggle" onclick="toggleSubmenu(event, 'brands')">BRANDS</a>
+            <div class="submenu" id="brands">
+                <a href="royalEnfield.html">Royal Enfield</a>
+                <a href="yamaha.html">Yamaha</a>
+                <a href="bajaj.html">Bajaj</a>
+                <a href="honda.html">Honda</a>
+                <a href="hero.html">Hero</a>
+                <a href="suzuki.html">Suzuki</a>
+                <a href="harleyDavison.html">Harley-Davinson</a>
+                <a href="bmw.html">BMW</a>
+                <a href="tvs.html">TVS</a>
+            </div>
+            <a href="#">RESOURCES</a>
+            <a href="#">INSURANCE</a>
+        </nav>
+    </header>
+
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Title -->
+        <h1 class="mt-8 text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
+            YAMAHA MotorCycle
+        </h1> <br>
+
+        <!-- Updated + Share -->
+        <div class="flex items-center gap-3">
+            <div
+                class="inline-block bg-yellow-100 text-yellow-800 font-semibold px-3 py-1 rounded-md shadow-sm hover:bg-yellow-200 transition">
+                <a href="#">
+                    Updated: <span class="font-normal">December 6th, 2021</span>
+                </a>
+            </div>
+            <div
+                class="inline-block bg-darkblue-100 text-blue-800 font-semibold px-3 py-1 rounded-md shadow-sm hover:bg-darkblue-200 transition">
+                <a href="https://economictimes.indiatimes.com/topic/yamaha" class="hover:underline">Articles</a> | <a
+                    href="https://www.yamaha-motor-india.com/two-wheeler.html" class="hover:underline">Website</a>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!--Image 1-->
+    <div
+        class="max-w-5xl mx-auto my-12 p-8 bg-white rounded-xl shadow-lg flex flex-col md:flex-row gap-10 items-center">
+        <!-- Image (left side, larger) -->
+        <img src="../images/royalEnfield-page1.avif"
+            alt="Yamaha XSR900 Motorcycle" class="w-full md:w-2/3 rounded-lg object-cover" />
+
+        <!-- Text (right side, larger font) -->
+        <div class="flex-1">
+            <h2 class="text-4xl font-extrabold text-slate-900">XSR900</h2>
+            <p class="mt-5 text-lg text-slate-700 leading-relaxed">
+                The Yamaha XSR900 is a retro-inspired sport motorcycle that blends classic styling
+                with modern engineering. Featuring a powerful inline three-cylinder engine,
+                advanced electronics, and agile handling, the XSR900 offers riders a unique mix
+                of performance, comfort, and timeless design. Its distinctive looks combined with
+                cutting-edge technology make it a true icon in Yamaha’s sport heritage lineup.
+            </p>
+        </div>
+    </div>
+
+
+
+    <!--Image 2-->
+    <div
+        class="max-w-5xl mx-auto my-12 p-8 bg-white rounded-xl shadow-lg flex flex-col md:flex-row gap-10 items-center">
+        <!-- Image -->
+        <img src="../images/royalEnfield-page2.avif"
+            alt="Yamaha YZF-R1M Motorcycle" class="w-full md:w-2/3 rounded-lg object-cover" />
+
+        <!-- Text -->
+        <div class="flex-1">
+            <h2 class="text-4xl font-extrabold text-slate-900">YZF-R1M</h2>
+            <p class="mt-5 text-lg text-slate-700 leading-relaxed">
+                The Yamaha YZF-R1M is a track-focused superbike built with cutting-edge
+                technology and MotoGP-inspired performance. Featuring a powerful crossplane
+                inline four-cylinder engine, lightweight chassis, and advanced electronic
+                rider aids, the R1M delivers precision handling and blistering speed.
+                Designed for riders who demand the ultimate in performance, the YZF-R1M
+                stands as Yamaha’s flagship superbike.
+            </p>
+        </div>
+    </div>
+
+
+    <!--Image 3-->
+    <div
+        class="max-w-5xl mx-auto my-12 p-8 bg-white rounded-xl shadow-lg flex flex-col md:flex-row gap-10 items-center">
+        <!-- Image -->
+        <img src="../images/royalEnfield-page3.jpg"
+            alt="Yamaha Ténéré 700" class="w-full md:w-2/3 rounded-lg object-cover" />
+
+        <!-- Text -->
+        <div class="flex-1">
+            <h2 class="text-4xl font-extrabold text-slate-900">Ténéré 700</h2>
+            <p class="mt-5 text-lg text-slate-700 leading-relaxed">
+                The Yamaha Ténéré 700 is a rugged adventure bike designed to conquer both on-road and off-road
+                challenges.
+                Equipped with Yamaha’s 689cc parallel-twin engine, it delivers a perfect balance of power, reliability,
+                and fuel efficiency.
+                With long-travel suspension, lightweight agility, and rally-inspired styling, the Ténéré 700 is built
+                for riders who crave exploration,
+                adventure, and freedom on every journey.
+            </p>
+        </div>
+    </div>
+
+
+    <!--Image 4-->
+    <div
+        class="max-w-5xl mx-auto my-12 p-8 bg-white rounded-xl shadow-lg flex flex-col md:flex-row gap-10 items-center">
+        <!-- Image -->
+        <img src="../images/royalEnfield-page4.avif" alt="Yamaha MT-09 / MT-09SP"
+            class="w-full md:w-2/3 rounded-lg object-cover" />
+
+        <!-- Text -->
+        <div class="flex-1">
+            <h2 class="text-4xl font-extrabold text-slate-900">MT-09 / MT-09SP</h2>
+            <p class="mt-5 text-lg text-slate-700 leading-relaxed">
+                The Yamaha MT-09 and MT-09SP are hyper naked motorcycles that deliver raw power,
+                razor-sharp handling, and aggressive styling. Powered by the renowned 890cc CP3
+                three-cylinder engine, they offer thrilling torque and unmatched agility. The SP
+                edition enhances the experience with premium suspension, exclusive color schemes,
+                and advanced rider technology, making it the ultimate expression of Yamaha’s
+                hyper naked lineup.
+            </p>
+        </div>
+    </div>
+
+    <!--Image 5-->
+    <div
+        class="max-w-5xl mx-auto my-12 p-8 bg-white rounded-xl shadow-lg flex flex-col md:flex-row gap-10 items-center">
+        <!-- Image -->
+        <img src="../images/royalEnfield-page5.webp" alt="Yamaha YZF-R9" class="w-full md:w-2/3 rounded-lg object-cover" />
+
+        <!-- Text -->
+        <div class="flex-1">
+            <h2 class="text-4xl font-extrabold text-slate-900">YZF-R9</h2>
+            <p class="mt-5 text-lg text-slate-700 leading-relaxed">
+                The Yamaha YZF-R9 is Yamaha’s latest addition to its supersport lineup, delivering
+                an exhilarating combination of power, agility, and cutting-edge technology.
+                Equipped with the renowned CP3 inline 3-cylinder engine, it offers thrilling
+                acceleration and precise handling for both street and track riding. With its
+                aerodynamic design, aggressive styling, and race-inspired DNA, the YZF-R9 brings
+                the ultimate supersport experience to riders who demand performance and style.
+            </p>
+        </div>
+    </div>
+
+
+    <!--Image 6-->
+    <div
+        class="max-w-5xl mx-auto my-12 p-8 bg-white rounded-xl shadow-lg flex flex-col md:flex-row gap-10 items-center">
+        <!-- Image -->
+        <img src="../images/royalEnfield-page6.avif" alt="Yamaha Tracer 9 GT+" class="w-full md:w-2/3 rounded-lg object-cover" />
+
+        <!-- Text -->
+        <div class="flex-1">
+            <h2 class="text-4xl font-extrabold text-slate-900">Tracer 9 GT+</h2>
+            <p class="mt-5 text-lg text-slate-700 leading-relaxed">
+                The Yamaha Tracer 9 GT+ is a premium sport-touring motorcycle built for long-distance
+                comfort and performance. Powered by the versatile CP3 890cc inline 3-cylinder engine,
+                it delivers smooth power with plenty of torque for spirited rides. Featuring advanced
+                rider aids, electronic suspension, cornering ABS, and cutting-edge connectivity, the
+                Tracer 9 GT+ ensures a refined and exhilarating touring experience with Yamaha’s
+                signature reliability and style.
+            </p>
+        </div>
+    </div>
+
+
+    <!-- Pagination -->
+    <div class="pagination">
+        <a href="royalEnfield.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">1</a>
+        <a href="yamaha.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">2</a>
+        <a href="bajaj.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">3</a>
+        <a href="honda.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">4</a>
+        <a href="hero.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">5</a>
+        <a href="suzuki.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">6</a>
+        <a href="harleyDavison.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">7</a>
+        <a href="bmw.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">8</a>
+        <a href="tvs.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">9</a>
+    </div>
+
+
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Logo -->
+            <div class="flex justify-center items-center space-x-2">
+                <img src="../images/LOGO.ico" alt="Kick Start Garage Logo" class="h-10 w-auto object-contain">
+            </div>
+
+            <!-- Links -->
+            <div class="footer-links">
+                <a href="#">About</a>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Contact us</a>
+                <a href="#">Advertising</a>
+                <a href="#">Copyright</a>
+            </div>
+
+            <!-- Social Icons -->
+            <div class="footer-social">
+                <span>Follow us</span>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+
+            <!-- Copyright -->
+            <div class="footer-copy">
+                © 2025 Nuts and Bolts. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kick Start Garage</title>
+  <link rel="icon" type="image/x-icon" href="images/logo 1.ico">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="images/LOGO.ico" alt="Kick Start Garage Logo" class="logo-img">
+      <span>Kick Start Garage</span>
+    </div>
+
+
+    <!-- Always visible Search Bar -->
+    <div class="search-bar">
+      <input type="text" placeholder="Search">
+    </div>
+
+    <a href="Brands/signup-page.html" class="join-btn" id="signup-btn">Sign Up</a>
+    <a href="Brands/Login-page.html" class="join-btn" id="login-btn">Log In</a>
+    <a href="Brands/profile-page.html" class="join-btn" id="profile-link" style="display: none;">Profile</a>
+    <button class="join-btn" id="logout-btn" style="display: none;">Log Out</button>
+
+
+    <div class="hamburger" onclick="toggleMenu()">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+
+    <!-- Slide Menu -->
+    <nav class="menu" id="menu">
+      <span class="close-btn" onclick="toggleMenu()">✖</span>
+      <a href="#">SPECS</a>
+      <a href="#">CLASSIFIEDS</a>
+      <a href="#">BIKE REVIEWS</a>
+      <a href="#" class="toggle" onclick="toggleSubmenu(event, 'reviews')">PRODUCT REVIEWS</a>
+      <div class="submenu" id="reviews">
+        <a href="#">Helmets</a>
+        <a href="#">Gear</a>
+      </div>
+      <a href="#" class="toggle" onclick="toggleSubmenu(event, 'types')">TYPES</a>
+      <div class="submenu" id="types">
+        <a href="#">Sport</a>
+        <a href="#">Cruiser</a>
+      </div>
+      <a href="#" class="toggle" onclick="toggleSubmenu(event, 'brands')">BRANDS</a>
+      <div class="submenu" id="brands">
+        <a href="Brands/royalEnfield.html">Royal Enfield</a>
+        <a href="Brands/yamaha.html">Yamaha</a>
+        <a href="Brands/bajaj.html">Bajaj</a>
+        <a href="Brands/honda.html">Honda</a>
+        <a href="Brands/hero.html">Hero</a>
+        <a href="Brands/suzuki.html">Suzuki</a>
+        <a href="Brands/harleyDavison.html">Harley-Davinson</a>
+        <a href="Brands/bmw.html">BMW</a>
+        <a href="Brands/tvs.html">TVS</a>
+      </div>
+      <a href="#">RESOURCES</a>
+      <a href="#">INSURANCE</a>
+    </nav>
+  </header>
+
+
+  <div class="container">
+
+    <!-- Hero -->
+    <div class="himalayan">
+      <img src="images/Main Image.jpg" alt="Himalayan royalEnfield"> <br>
+      <h1>Royal Enfield Himalayan 450</h1>
+    </div>
+
+    <!-- Top small cards -->
+    <div class="top-cards">
+      <div class="card">
+        <!-- YouTube Card -->
+        <a href="https://www.youtube.com/watch?v=AGX3eZrGNao" target="_blank" class="card video-card">
+          <div class="video-wrapper">
+            <iframe src="https://www.youtube.com/embed/AGX3eZrGNao?si=GIFsrN-LR7bNwOsr" title="YouTube video player"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+            </iframe>
+          </div>
+          <p>Royal Enfield Himalayan 350 – Video Review</p>
+        </a>
+      </div>
+      <div class="card">
+        <div class="video-wrapper">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/7VdCxKz9sWQ?si=dp5AetwziV-nRdex"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <p>Yamaha R3 - video review</p>
+      </div>
+      <div class="card">
+        <div class="video-wrapper">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/JxoTNM9hdEs?si=Qc5tUUY1MjYQ70WE"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <p>Suzuki V-STROM 800- video review</p>
+      </div>
+      <div class="card">
+        <div class="video-wrapper">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/6WV8Ik1B10A?si=zkGRVwRxLM4RHBt-"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <p>2025 Honda India's Most Futuristic 125cc-</p>
+      </div>
+    </div>
+
+    <!-- Section Title -->
+    <h2>Latest motorcycle news, reviews, and editorials</h2>
+
+    <!-- News Grid -->
+    <div class="news-grid">
+      <div class="news-card">
+        <img src="https://static.toiimg.com/photo/123236584/toi-opt.jpg" alt="Hunter 350 Graphite Grey"
+          class="news-img">
+        <div class="news-content">
+          <h3>2025 Royal Enfield Hunter 350 Gets New Colour Option</h3>
+          <div class="news-meta">
+            <span><i class="fas fa-newspaper"></i> Times of India</span>
+            <span>Aug 11, 2025</span>
+          </div>
+          <p>Royal Enfield has added a matte Graphite Grey shade with neon yellow accents
+            to the Hunt
+            <a href="https://timesofindia.indiatimes.com/auto/bikes/2025-royal-enfield-hunter-350-gets-new-colour-option-price-details/articleshow/123236584.cms"
+              target="_blank" rel="noopener">Read more</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="news-card">
+        <img src="images/yamaha.jpg" alt="Yamaha’s FZ-S Fi Hybrid Review: More tech, more efficiency, same old DNA"
+          class="news-img">
+        <div class="news-content">
+          <h3>Yamaha’s FZ-S Fi Hybrid Review: More tech, more efficiency, same old DNA</h3>
+          <div class="news-meta">
+            <span><i class="fas fa-newspaper"></i> Times of India</span>
+            <span>Aug 10, 2025</span>
+          </div>
+          <p>
+            Yamaha’s updated FZ-S Fi Hybrid delivers improved mileage and smarter features, while keeping its familiar
+            riding DNA intact.
+            <a href="https://timesofindia.indiatimes.com/auto/bikes/yamahas-fz-s-fi-hybrid-review-more-tech-more-efficiency-same-old-dna/articleshow/123131268.cms?utm_source=chatgpt.com"
+              target="_blank" rel="noopener">Read more</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="news-card">
+        <img src="https://static.toiimg.com/photo/122766184/toi-opt.jpg" alt="2025 TVS Apache RR 310" class="news-img">
+        <div class="news-content">
+          <h3>2025 TVS Apache RR 310 Launched With Next-Level Upgrades</h3>
+          <div class="news-meta">
+            <span><i class="fas fa-newspaper"></i> Times of India</span>
+            <span>Aug 25, 2025</span>
+          </div>
+          <p>The new Apache RR 310 comes with advanced ride modes, Bluetooth-enabled TFT display, and optional race kits
+            for performance enthusiasts.
+            <a href="https://timesofindia.indiatimes.com/auto/bikes/2025-tvs-apache-rtr-310-2025-launched-with-next-level-upgrades-and-personalisation-check-price-features-and-availability/articleshow/122766184.cms"
+              target="_blank" rel="noopener">Read more</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="news-card">
+        <img src="images/bajaj.jpg" alt="Bajaj Freedom 125 NG04" class="news-img">
+        <div class="news-content">
+          <h3>Bajaj Freedom 125 NG04: India's First CNG-Powered Motorcycle</h3>
+          <div class="news-meta">
+            <span><i class="fas fa-newspaper"></i> Popular Bajaj</span>
+            <span>July 9, 2024</span>
+          </div>
+          <p>Bajaj Auto has launched the world's first CNG-powered motorcycle, the Freedom 125 NG04, offering a combined
+            range of 330 km with both CNG and petrol modes. <a
+              href="https://www.popularbajaj.com/freedom/freedom125ng04.php" target="_blank" rel="noopener">Read
+              more</a></p>
+        </div>
+      </div>
+
+      <div class="news-card">
+        <img src="images/hero.jpg" alt="Hero Xtreme 250R" class="news-img">
+        <div class="news-content">
+          <h3>Hero Xtreme 250R: India's Fastest 250cc Street Fighter</h3>
+          <div class="news-meta">
+            <span><i class="fas fa-newspaper"></i> Hero MotoCorp</span>
+            <span>Mar 15, 2025</span>
+          </div>
+          <p>The Hero Xtreme 250R is powered by a 249cc liquid-cooled DOHC engine delivering 29.5 bhp and 25 Nm of
+            torque.
+            <a href="https://www.heromotocorp.com/en-in/blogs/inside-the-engine-how-the-250cc-setup-powers-the-xtreme-250r.html"
+              target="_blank" rel="noopener">Read more</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="news-card">
+        <img src="images/suzuki.jpg" alt="Suzuki V-Strom SX 250" class="news-img">
+        <div class="news-content">
+          <h3>Suzuki V-Strom SX 250: Adventure-Ready 250cc Tourer</h3>
+          <div class="news-meta">
+            <span><i class="fas fa-newspaper"></i> Suzuki India</span>
+            <span>Aug 30, 2025</span>
+          </div>
+          <p>The Suzuki V-Strom SX 250 is a lightweight adventure-tourer featuring a 249cc oil-cooled engine, 19-inch
+            front wheel, and a 12-liter fuel tank.
+            <a href="https://www.suzukimotorcycle.co.in/product-details/v-strom-sx" target="_blank" rel="noopener">Read
+              more</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="news-card">
+        <img src="images/ktm.jpg" alt="KTM 1390 Super Duke R" class="news-img">
+        <div class="news-content">
+          <h3>KTM 1390 Super Duke R: The Beast Unleashed</h3>
+          <div class="news-meta">
+            <span><i class="fas fa-newspaper"></i> KTM</span>
+            <span>Dec 7, 2023</span>
+          </div>
+          <p>The KTM 1390 Super Duke R boasts a 1350cc LC8 V-twin engine delivering 190 hp and 145 Nm of torque.
+            <a href="https://www.ktm.com/en-int/models/naked-bike/2025-ktm-1390-superduker.html" target="_blank"
+              rel="noopener">Read more</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="news-card">
+        <img src="images/triumph.jpg" alt="Triumph Thruxton 400" class="news-img">
+        <div class="news-content">
+          <h3>Triumph Thruxton 400: India's New Café Racer</h3>
+          <div class="news-meta">
+            <span><i class="fas fa-newspaper"></i> Triumph Motorcycles India</span>
+            <span>Aug 29, 2025</span>
+          </div>
+          <p>The Triumph Thruxton 400 is a modern café racer featuring a 398cc liquid-cooled engine producing 42 PS and
+            37.5 Nm of torque.
+            <a href="https://economictimes.indiatimes.com/news/new-updates/triumph-thruxton-400-cafe-racer-arrives-in-india-check-price-engine-colour-options-engine-performance/articleshow/123182568.cms"
+              target="_blank" rel="noopener">Read more</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pagination -->
+  <div class="pagination">
+    <a href="Brands/royalEnfield.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">1</a>
+    <a href="Brands/yamaha.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">2</a>
+    <a href="Brands/bajaj.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">3</a>
+    <a href="Brands/honda.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">4</a>
+    <a href="Brands/hero.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">5</a>
+    <a href="Brands/suzuki.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">6</a>
+    <a href="Brands/harleyDavison.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">7</a>
+    <a href="Brands/bmw.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">8</a>
+    <a href="Brands/tvs.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">9</a>
+  </div>
+
+
+  <footer class="footer bg-gray-100 mt-16 py-6 text-center">
+    <div class="footer-container space-y-4">
+      <!-- Logo -->
+      <div class="flex justify-center items-center space-x-2">
+        <img src="images/LOGO.ico" alt="Kick Start Garage Logo" class="h-10 w-auto object-contain">
+      </div>
+
+      <!-- Links -->
+      <div class="footer-links">
+        <a href="#">About</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Contact us</a>
+        <a href="#">Advertising</a>
+        <a href="#">Copyright</a>
+      </div>
+
+      <!-- Social Icons -->
+      <div class="footer-social">
+        <span>Follow us</span>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-x-twitter"></i></a>
+        <a href="https://www.instagram.com/kick__start__garage?igsh=ZG14aWp2bzNycXBv"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+
+      <!-- Copyright -->
+      <div class="footer-copy">
+        © 2025 Nuts and Bolts. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>

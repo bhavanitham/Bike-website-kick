@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harley-Davidson | Kick Start Garage</title>
+    <link rel="icon" href="../images/logo 1.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="bg-white text-slate-900">
+    <header>
+        <div class="logo">
+            <img src="../images/LOGO.ico" alt="Kick Start Garage Logo" class="logo-img">
+            <span>Kick Start Garage</span>
+        </div>
+
+        <!-- Always visible Search Bar -->
+        <div class="search-bar">
+            <input type="text" placeholder="Search ">
+        </div>
+
+        <a href="Brands/signup-page.html" class="join-btn" id="signup-btn">Sign Up</a>
+        <a href="Brands/Login-page.html" class="join-btn" id="login-btn">Log In</a>
+        <a href="Brands/profile-page.html" class="join-btn" id="profile-link" style="display: none;">Profile</a>
+        <button class="join-btn" id="logout-btn" style="display: none;">Log Out</button>
+
+        <div class="hamburger" onclick="toggleMenu()">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+
+        <!-- Slide Menu -->
+        <nav class="menu" id="menu">
+            <span class="close-btn" onclick="toggleMenu()">✖</span>
+            <a href="#">SPECS</a>
+            <a href="#">CLASSIFIEDS</a>
+            <a href="#">BIKE REVIEWS</a>
+            <a href="#" class="toggle" onclick="toggleSubmenu(event, 'reviews')">PRODUCT REVIEWS</a>
+            <div class="submenu" id="reviews">
+                <a href="#">Helmets</a>
+                <a href="#">Gear</a>
+            </div>
+            <a href="#" class="toggle" onclick="toggleSubmenu(event, 'types')">TYPES</a>
+            <div class="submenu" id="types">
+                <a href="#">Sport</a>
+                <a href="#">Cruiser</a>
+            </div>
+            <a href="#" class="toggle" onclick="toggleSubmenu(event, 'brands')">BRANDS</a>
+            <div class="submenu" id="brands">
+                <a href="royalEnfield.html">Royal Enfield</a>
+                <a href="Brands/yamaha.html">Yamaha</a>
+                <a href="bajaj.html">Bajaj</a>
+                <a href="honda.html">Honda</a>
+                <a href="hero.html">Hero</a>
+                <a href="suzuki.html">Suzuki</a>
+                <a href="harleyDavison.html">Harley-Davinson</a>
+                <a href="bmw.html">BMW</a>
+                <a href="tvs.html">TVS</a>
+            </div>
+            <a href="#">RESOURCES</a>
+            <a href="#">INSURANCE</a>
+        </nav>
+    </header>
+
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Title -->
+        <h1 class="mt-8 text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
+            HARLEY DAVIDSON MotorCycle
+        </h1> <br>
+
+        <!-- Updated + Share -->
+        <div class="flex items-center gap-3">
+            <div
+                class="inline-block bg-yellow-100 text-yellow-800 font-semibold px-3 py-1 rounded-md shadow-sm hover:bg-yellow-200 transition">
+                <a href="#">
+                    Updated: <span class="font-normal">December 6th, 2021</span>
+                </a>
+            </div>
+            <div
+                class="inline-block bg-darkblue-100 text-blue-800 font-semibold px-3 py-1 rounded-md shadow-sm hover:bg-darkblue-200 transition">
+                <a href="https://economictimes.indiatimes.com/topic/harley-davidson" class="hover:underline">Articles</a> | <a href="https://www.harley-davidsonx440.com/" class="hover:underline">Website</a>
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+    <!--Image 1-->
+    <div
+        class="flex flex-col md:flex-row items-center gap-6 bg-white shadow-lg rounded-2xl p-6 max-w-4xl mx-auto mt-10">
+        <!-- Bike Image -->
+        <img src="../images/harley-page.jpg"
+            alt="Harley-Davidson Sportster" class="w-full md:w-1/2 rounded-xl">
+
+        <!-- Bike Info -->
+        <div class="flex flex-col md:w-1/2 text-center md:text-left">
+            <h2 class="text-2xl font-bold text-gray-800 mb-3">Harley-Davidson Sportster</h2>
+            <p class="text-gray-600 leading-relaxed">
+                The Harley-Davidson Sportster is an iconic cruiser motorcycle, blending classic American style with
+                modern engineering.
+                Known for its V-Twin engine, low stance, and customizable design, it’s a timeless favorite among Harley
+                enthusiasts worldwide.
+            </p>
+        </div>
+    </div>
+
+    <!--Image 2-->
+    <div
+        class="flex flex-col md:flex-row items-center gap-6 bg-white shadow-lg rounded-2xl p-6 max-w-4xl mx-auto mt-10">
+        <!-- Bike Image -->
+        <img src="../images/harley-page3.jpeg"
+            alt="Harley-Davidson Softail" class="w-full md:w-1/2 rounded-xl">
+
+        <!-- Bike Info -->
+        <div class="flex flex-col md:w-1/2 text-center md:text-left">
+            <h2 class="text-2xl font-bold text-gray-800 mb-3">Harley-Davidson Softail</h2>
+            <p class="text-gray-600 leading-relaxed">
+                The Harley-Davidson Softail combines classic cruiser styling with modern comfort and performance.
+                Featuring a hidden rear suspension, Milwaukee-Eight engine, and timeless Harley design, the Softail
+                is a perfect blend of tradition and innovation for long, smooth rides.
+            </p>
+        </div>
+    </div>
+
+    <!--Image 3-->
+    <div
+        class="flex flex-col md:flex-row items-center gap-6 bg-white shadow-lg rounded-2xl p-6 max-w-4xl mx-auto mt-10">
+        <!-- Bike Image -->
+        <img src="https://cdn-fastly.motorcycle.com/media/2023/03/30/11414695/harley-davidson-motorcycles.jpg?size=720x845&nocrop=1"
+            alt="Harley-Davidson FLT Touring" class="w-full md:w-1/2 rounded-xl">
+
+        <!-- Bike Info -->
+        <div class="flex flex-col md:w-1/2 text-center md:text-left">
+            <h2 class="text-2xl font-bold text-gray-800 mb-3">Harley-Davidson FLT Touring</h2>
+            <p class="text-gray-600 leading-relaxed">
+                The Harley-Davidson FLT Touring series is built for long-distance riders who demand comfort, power,
+                and classic American touring style. Equipped with a powerful Milwaukee-Eight engine, advanced
+                suspension, and premium touring features, the FLT ensures smooth and comfortable rides on highways
+                and long road trips.
+            </p>
+        </div>
+    </div>
+
+    <!--Image 4-->
+    <div
+        class="flex flex-col md:flex-row items-center gap-6 bg-white shadow-lg rounded-2xl p-6 max-w-4xl mx-auto mt-10">
+        <!-- Bike Image -->
+        <img src="../images/harley.jpeg"
+            alt="Harley-Davidson Milwaukee-Eight Engine" class="w-full md:w-1/2 rounded-xl">
+
+        <!-- Bike Info -->
+        <div class="flex flex-col md:w-1/2 text-center md:text-left">
+            <h2 class="text-2xl font-bold text-gray-800 mb-3">Harley-Davidson Milwaukee-Eight Engine</h2>
+            <p class="text-gray-600 leading-relaxed">
+                The Milwaukee-Eight engine is Harley-Davidson’s latest generation V-Twin powerplant, delivering
+                stronger acceleration, improved cooling, and a smoother ride. Known for its iconic Harley rumble
+                and modern engineering, it combines heritage styling with cutting-edge performance for both city
+                cruising and long-distance touring.
+            </p>
+        </div>
+    </div>
+
+    <!--Image 5-->
+    <div
+        class="flex flex-col md:flex-row items-center gap-6 bg-white shadow-lg rounded-2xl p-6 max-w-4xl mx-auto mt-10">
+        <!-- Bike Image -->
+        <img src="../images/harley-page1.jpeg"
+            alt="Harley-Davidson LiveWire" class="w-full md:w-1/2 rounded-xl">
+
+        <!-- Bike Info -->
+        <div class="flex flex-col md:w-1/2 text-center md:text-left">
+            <h2 class="text-2xl font-bold text-gray-800 mb-3">Harley-Davidson LiveWire</h2>
+            <p class="text-gray-600 leading-relaxed">
+                The Harley-Davidson LiveWire is the brand’s first all-electric motorcycle, designed for a new era of
+                performance and sustainability. It delivers instant torque, rapid acceleration, and a high-tech
+                riding experience, while keeping Harley’s signature design DNA alive in a futuristic package.
+            </p>
+        </div>
+    </div>
+
+    <!--Image 6-->
+    <div
+        class="flex flex-col md:flex-row items-center gap-6 bg-white shadow-lg rounded-2xl p-6 max-w-4xl mx-auto mt-10">
+        <!-- Bike Image -->
+        <img src="https://cdn-fastly.motorcycle.com/media/2023/03/30/11414713/harley-davidson-motorcycles.jpg?size=720x845&nocrop=1"
+            alt="Harley-Davidson Pan America" class="w-full md:w-1/2 rounded-xl">
+
+        <!-- Bike Info -->
+        <div class="flex flex-col md:w-1/2 text-center md:text-left">
+            <h2 class="text-2xl font-bold text-gray-800 mb-3">Harley-Davidson Pan America</h2>
+            <p class="text-gray-600 leading-relaxed">
+                The Harley-Davidson Pan America is an adventure touring motorcycle built for riders who seek both
+                on-road comfort and off-road capability. With a rugged design, advanced suspension, and powerful engine,
+                it combines Harley’s heritage with modern adventure bike engineering.
+            </p>
+        </div>
+    </div>
+
+    <!-- Pagination -->
+    <div class="pagination">
+        <a href="royalEnfield.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">1</a>
+        <a href="yamaha.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">2</a>
+        <a href="bajaj.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">3</a>
+        <a href="honda.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">4</a>
+        <a href="hero.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">5</a>
+        <a href="suzuki.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">6</a>
+        <a href="harleyDavison.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">7</a>
+        <a href="bmw.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">8</a>
+        <a href="tvs.html" class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400">9</a>
+    </div>
+
+
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Logo -->
+            <div class="flex justify-center items-center space-x-2">
+                <img src="../images/LOGO.ico" alt="Kick Start Garage Logo" class="h-10 w-auto object-contain">
+            </div>
+
+            <!-- Links -->
+            <div class="footer-links">
+                <a href="#">About</a>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Contact us</a>
+                <a href="#">Advertising</a>
+                <a href="#">Copyright</a>
+            </div>
+
+            <!-- Social Icons -->
+            <div class="footer-social">
+                <span>Follow us</span>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+
+            <!-- Copyright -->
+            <div class="footer-copy">
+                © 2025 Nuts and Bolts. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>
